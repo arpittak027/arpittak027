@@ -76,7 +76,7 @@ An agentic collaborative workspace where humans and AI agents build together in 
 ## Connect With Me
 
 <p align="center">
-  <a href="https://arpittak.netlify.app/">Portfolio</a> •
+  <a href="https://arpittak027.github.io/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/arpit-tak-a865492a4">LinkedIn</a> •
   <a href="https://github.com/arpittak027">GitHub</a>
 </p>
