@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arpittak.netlify.app/">
+  <a href="https://arpittak027.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/arpit-tak-a865492a4">
